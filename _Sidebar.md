@@ -12,6 +12,7 @@
 - [[GSM-Security]]
 - [[Installation]]
 - [[Investigation-Guide]]
+- [[Live-Decoders]]
 - [[Protocol-Catalog]]
 - [[Quick-Start]]
 - [[Radio-and-Repeaters]]

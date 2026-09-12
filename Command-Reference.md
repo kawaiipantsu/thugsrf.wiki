@@ -1,6 +1,6 @@
 # Command reference
 
-Generated from `thugsrf 0.2.1 --help`. Global `--frequency` accepts Hz/kHz/MHz/GHz; other numeric options retain the units shown in their help.
+Generated from `thugsrf 0.3.0 --help`. Global `--frequency` accepts Hz/kHz/MHz/GHz; other numeric options retain the units shown in their help.
 
 ## thugsrf
 
@@ -22,7 +22,7 @@ Commands:
   record       Capture RF IQ or audio WAV, plus metadata, without overwriting a file
   analyze      Analyze recorded IQ/WAV; saves an investigation to SQLite
   scan         Scan a finite frequency range with passive captures
-  decode       Extract envelope pulses or FSK discriminator values
+  decode       Decode FM RDS, envelope pulses, or FSK discriminator values
   encode       Encode binary symbols as OOK IQ or Bell 202 AFSK audio. Does not transmit
   demod        Demodulate centered AM/FM IQ into mono WAV
   replay       Transmit a finite signed 8-bit IQ file with HackRF
@@ -429,7 +429,7 @@ Options:
 ## thugsrf decode
 
 ```text
-Extract envelope pulses or FSK discriminator values
+Decode FM RDS, envelope pulses, or FSK discriminator values
 
 Usage: thugsrf decode [OPTIONS] <INPUT>
 

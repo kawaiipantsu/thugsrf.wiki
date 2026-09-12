@@ -1,6 +1,6 @@
 # Terminal screenshots
 
-Actual xterm captures from the application. UI and CLI screenshots show 0.2.1; the passive hardware Survey capture is from 0.2.0.
+Actual xterm captures from the application. Screenshots illustrate the layout from 0.2.1; the passive hardware Survey capture is from 0.2.0. The 0.3.0 controls and live console are documented in [[Terminal-Manual]] and [[Live-Decoders]].
 
 ## 170×50 Spectrum — synthetic demo
 
